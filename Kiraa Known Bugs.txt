@@ -1,17 +1,17 @@
-1, when navlinks click to the sections the navs still there(on mobile responses).(Bug Fixes)
+1. when navlinks click to the sections the navs still there(on mobile responses).(Bug Fixes)
 
-2, All pages Responsiveness for large Devices. 
+2. All pages Responsiveness for large Devices. 
 
-4, Responsiveness of the Half pages
+4. Responsiveness of the Half pages
 
-3, JS (script.js) improvment
+3. JS (script.js) improvment
 
-4, Dashboard Built Year JS
+4. Dashboard Built Year JS
 
-5, Payment Section Radio Button fix
+5. Payment Section Radio Button fix
 
-6, Improve CSS code or enhance(to minimize the code line)
+6. Improve CSS code or enhance(to minimize the code line)
 
-7, User Account drop down menu fix
+7. User Account drop down menu fix
 
-8, Website Icon
+8. Website FaviIcon
