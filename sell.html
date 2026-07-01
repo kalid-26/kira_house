@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kira Seller--</title>
+
+    <!-- main css stylesheet  -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- responsiveness  -->
+     <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- remix icons link  -->
+    <link rel="stylesheet" href="assets/icons/remixicon.css">
+
+    <!-- website logo  -->
+    <link rel="shortcut icon" href="assets/images/bg.png" type="image/x-icon">
+
+</head>
+<body>
+
+
+  <main>
+        <!-- navigation container  -->
+        <section class="main_header">
+            <nav>
+               
+                <div class="logo">
+                    <a href="#">
+                        <i class="ri-home-smile-2-line"></i>
+                        <h2>Kira</h2>
+                    </a>
+                </div>
+
+                <ul>
+                    <li><a href="dashboard.html">Home</a></li>
+                    <li><a href="inprogress.html">Progress</a></li>
+                    <li><a href="sell.html">Sell</a></li>
+                    <li><a href="dealers.html">Dealers</a></li> 
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="settings.html"><i class="ri-settings-2-line"></i></a></li>
+                    <!-- <li><a href="#"><i class="ri-user-3-line"></i></a></li> -->
+                </ul>
+
+                <i class="ri-menu-3-line" id="menuIcon"></i>
+            </nav>
+        </section>
+
+
+        <!-- main content container  -->
+        <section class="main_content">
+            <div class="seller_container">
+               <div class="contents">
+                   <div>
+                        <article class="seller_info">
+                            <h4>Seller Info</h4>
+                            <form action="#">
+                                <div class="form_group">
+                                    <label for="fname">Full Name</label>
+                                    <input type="text" placeholder="enter your full name" required>
+                                </div>
+                                <div class="form_group">
+                                    <label for="fname">National ID[ID]</label>
+                                    <input type="text" placeholder="your national id id" required>
+                                </div>
+                            </form>
+                        </article>                       
+                   </div>
+
+                    <div class="uploadImageConatiner">
+                        <article class="house_photo">
+                            <h4>House Photo(minimum 4 views)</h4>                 
+                            <label for="input_file" id="dropImage">
+                                <input type="file" accept="image/*" id="input_file" hidden required>
+
+                                <div class="img_view">
+                                    <i class="ri-arrow-up-circle-line"></i>
+                                    <p>upload</p>
+                                </div>
+                            </label>                  
+                        </article>
+
+                        <article class="property_owner_photo">
+                            <h4>Property Owner(Licence)</h4>
+                        
+                            <label for="input_file2" id="dropImage2">
+                                <input type="file" accept="image/*" id="input_file2" hidden required>
+
+                                <div class="img_view2">
+                                    <i class="ri-arrow-up-circle-line"></i>
+                                    <p>upload</p>
+                                </div>
+                            </label>                       
+                        </article>
+                    </div>
+
+                    <div>
+                        <article class="uploadbtn">
+                            <button type="submit">Upload</button>
+                        </article>
+                    </div>
+
+               </div>
+            </div>
+        </section>
+
+
+  </main>
+
+
+    <script src="assets/js/dashboard.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

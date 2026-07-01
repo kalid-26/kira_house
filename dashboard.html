@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kira Dashboard--</title>
+
+    <!-- main css stylesheet  -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- responsiveness  -->
+     <link rel="stylesheet" href="assets/css/responsive.css">
+     
+    <!-- remix icons link  -->
+    <link rel="stylesheet" href="assets/icons/remixicon.css">
+
+    <!-- website logo  -->
+    <link rel="shortcut icon" href="assets/images/bg.png" type="image/x-icon">
+
+</head>
+<body>
+
+    <main>
+        
+        <!-- navigation container  -->
+        <section class="main_header">
+            <nav>
+
+                <div class="logo">
+                    <a href="dashboard.html">
+                        <i class="ri-home-smile-2-line"></i>
+                        <h2>Kira</h2>
+                    </a>
+                </div>
+
+                <ul>
+                    <li><a href="dashboard.html">Home</a></li>
+                    <li><a href="inprogress.html">Progress</a></li>
+                    <li><a href="sell.html">Sell</a></li>
+                    <li><a href="dealers.html">Dealers</a></li>
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="settings.html"><i class="ri-settings-2-line"></i></a></li>
+                    <!-- <li><a href="#" id="UserDrop"><i class="ri-user-3-line"></i></a></li> -->
+                </ul>
+
+                <!-- <div class="submenu_container" id="userAcc">
+                    <div class="submenu">
+                        <a href="#">
+                            <h6><i class="ri-user-3-line"></i> My Profile</h6>
+                            <h6><i class="ri-home-smile-2-line"></i> Logout</h6>
+                        </a>
+                    </div>
+                </div> -->
+
+                <i class="ri-menu-3-line" id="menuIcon"></i>
+            </nav>
+        </section>
+
+        <!-- main content container  -->
+        <section class="main_content">
+            <aside>
+                <article class="buy_rent_links">
+                    <button type="button">Buy</button>
+                    <button type="button">Rent</button>
+                </article>
+
+                <article class="house_type">
+                    <h4>House Type</h4>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>Full House</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>Single Class</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>Town House</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>Lower Price</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>Apartment</label>
+                    </div>
+                   
+                </article>
+
+                <article class="price_range">
+                    <h4>Price Range</h4>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>1000 - 2000</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>2000 - 5000</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>6000 - 10,000</label>
+                    </div>
+                    <div class="check_box">
+                        <input type="checkbox">
+                        <label>10,000 - 20,000 above</label>
+                    </div>
+                    <div class="check_box">  
+                        <label id="custom"><a href="#">Custom</a></label>
+                    </div>
+                   
+                </article>
+
+                <article class="floor_area">
+                    <h4>Floor Area</h4>
+                    <form action="#">
+                        <div class="form_group">
+                            <label for="">Minimum</label>
+                            <input type="text" placeholder="40m2">
+                        </div>
+                        <div class="form_group">
+                            <label for="" class="secondLabel">Maximum</label>
+                            <input type="text" placeholder="100m2">
+                        </div>
+                    </form>
+                </article>
+
+                <article class="lot_area">
+                    <h4>Lot Area</h4>
+                    <form action="#">
+                        <div class="form_group">
+                            <label for="">Minimum</label>
+                            <input type="text" placeholder="140m2">
+                        </div>
+                        <div class="form_group">
+                            <label for="" class="secondLabel">Maximum</label>
+                            <input type="text" placeholder="1000m2">
+                        </div>
+                    </form>
+                </article>
+
+                <article class="built_year">
+                    <h4>Built Year</h4>
+                    <form action="#">
+                        <div class="form_group">
+                            <label for="start">Start Year</label>
+                            <select name="start_year" id="start"></select>
+                        </div>
+                        <div class="form_group">
+                            <label for="end">End Year</label>
+                            <select name="end_year" id="end"></select>
+                        </div>
+                    </form>
+                </article>
+
+                <article class="search_btn">
+                    <button type="submit">Search</button>
+                </article>
+
+            </aside>
+            <article class="content_container">
+                <div class="location_container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63334.31446374583!2d38.5629451682956!3d7.195731516146623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17b1558f7ae61fdd%3A0x477f68fd44f478bf!2sShashemene!5e0!3m2!1sen!2set!4v1726833642537!5m2!1sen!2set" 
+                        width="600" 
+                        height="220" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="house_contents">
+                    <div class="top_text">
+                        <div class="form_group">
+                            <label for="sort">Sort By: </label>
+                            <select name="sort" id="sort">
+                                <option value="newest">Newest</option>
+                                <option value="oldest">Oldest</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="liststyle_icons">
+                            <i class="ri-list-unordered"></i>
+                            <i class="ri-layout-grid-line"></i>
+                        </div>
+
+                        <div class="filter_house">
+                            <h5>Filter</h5>
+                            <i class="ri-equalizer-line"></i>
+                        </div>
+                    </div>
+
+                    <div class="houses">
+                        <div class="card">
+                            <a href="#"><h5 class="house_price">300, 000 ETB Monthly</h5></a>
+                            <div class="card_img">
+                                
+                                <a href="detailspage.html"><img src="assets/images/h1.jpg" alt="home-img"></a>
+                            </div>
+            
+                            <div class="card_bottom">
+                                <div class="bottom_right">
+                                    <h5>Amazing Smart Home</h5>
+                                    <small><i class="ri-map-pin-line"></i> Shashemene, Bishaan Gurracha</small>
+                                </div>
+                                <div class="bottom_left">                       
+                                    <h5>Rated 100%</h5>
+                                    <div class="stars">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <div class="card">
+                            <a href="#"><h5 class="house_price">200, 000 ETB Monthly</h5></a>
+                            <div class="card_img">
+                                <a href="detailspage.html"><img src="assets/images/h2.jpg" alt="home-img"></a>
+                            </div>
+            
+                            <div class="card_bottom">
+                                <div class="bottom_right">
+                                    <h5>Sole Smart Home</h5>
+                                    <small><i class="ri-map-pin-line"></i> Shashemene, Awasho</small>
+                                </div>
+                                <div class="bottom_left">                       
+                                    <h5>Rated 80%</h5>
+                                    <div class="stars">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-half-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <div class="card">
+                            <a href="#"><h5 class="house_price">100, 000 ETB Monthly</h5></a>
+                            <div class="card_img">
+                                <a href="detailspage.html"><img src="assets/images/h4.jpg" alt="home-img"></a>
+                            </div>
+            
+                            <div class="card_bottom">
+                                <div class="bottom_right">
+                                    <h5>Smart Home Chine Area</h5>
+                                    <small><i class="ri-map-pin-line"></i> Shashemene, Melkaa Odaa</small>
+                                </div>
+                                <div class="bottom_left">                       
+                                    <h5>Rated 65%</h5>
+                                    <div class="stars">
+                                        <i class="ri-star-fill" id="testa"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-half-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                        <i class="ri-star-line"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <a href="#"><h5 class="house_price">100, 000 ETB Monthly</h5></a>
+                            <div class="card_img">
+                                <a href="detailspage.html"><img src="assets/images/h3.jpg" alt="home-img"></a>
+                            </div>
+            
+                            <div class="card_bottom">
+                                <div class="bottom_right">
+                                    <h5>Smart Home Chine Area</h5>
+                                    <small><i class="ri-map-pin-line"></i> Shashemene, Melkaa Odaa</small>
+                                </div>
+                                <div class="bottom_left">                       
+                                    <h5>Rated 65%</h5>
+                                    <div class="stars">
+                                        <i class="ri-star-fill" id="testa"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-half-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                        <i class="ri-star-line"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <script src="assets/js/dashboard.js"></script>
+
+</body>
+</html>

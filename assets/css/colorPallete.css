@@ -1,0 +1,30 @@
+:root{
+    --primary-color: rgb(117, 13, 214);
+    /* --primary-color: #7c3db7ff; */
+    /* --secondary-color: #f5b201ff; */
+    --secondary-color: rgb(1, 245, 135);
+    --text-color: rgb(43, 43, 43);
+    --text-color2: rgb(245, 245, 245);
+    --bg-color: rgb(247, 247, 247);
+    --shadow: 0 10px 40px rgb(225, 225, 225);
+    --shadow2: 0 20px 10px rgb(210, 210, 210);
+    --card-shadow: 30px 5px 60px rgb(225, 225, 225);
+    --card-bg: #f3f3f3;
+    --card-border: 2px solid #ffffff;
+    --card-border-radius: 25px;
+    --hole-container-color: #f9f9f9;
+}
+
+.darkmode{
+    /* --primary-color: #7c3db7ff; */
+    --primary-color: rgb(1, 245, 135);;
+    --secondary-color: #f5b201ff;
+    --text-color: rgb(126, 126, 126);
+    --text-color2: rgb(43, 43, 43);
+    --bg-color: rgb(247, 247, 247);
+    --shadow: 0 30px 60px rgb(44, 44, 44);
+    --card-shadow: 20px 40px 30px rgb(27, 27, 27);
+    --card-bg: #121212;
+    --card-border: 2px solid #727272;
+    --hole-container-color: rgb(21, 18, 18); 
+}

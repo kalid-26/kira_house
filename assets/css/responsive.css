@@ -1,0 +1,2216 @@
+/* Extra Small devices (phones) */
+@media (max-width: 599px) {
+
+    .sign_container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sign_container .signRight{
+       display: none;
+    }
+    
+    .sign_container .signLeft{
+        width: 100%;
+        height: auto;
+        padding: 20vw 10vw;     
+        background-color: rgb(247, 243, 238);
+    }
+
+    .sign_container .signLeft .logo{
+        /* margin-top: 5vw 0; */
+        margin-bottom: 5vw;
+    }
+
+    .sign_container .signLeft .logo i, h2{ 
+        font-size: 5vw;
+    }
+
+    form .signTop h3{
+        font-size: 6vw;
+        margin-bottom: 2vw;  
+    }
+
+    form .signTop p{
+        font-size: 2.5vw;
+        margin-bottom: 8vw;       
+    }
+
+    form .form-group{
+        margin-bottom: 4vw;
+    }
+
+    form .form-group label{ 
+        margin-bottom: 0.8vw;
+     }
+
+    form .form-group input{
+        padding: 3vw 4vw;
+        width: 100%;
+    }
+
+    form .checkbox{
+        font-size: 3vw;
+        margin-bottom: 2vw;
+    }
+
+    form .signBtn{
+        padding: 1.5vw 6vw;
+        font-size: 3.5vw;
+        margin-top: 0;
+    }
+
+    form .signBottom{
+        margin-top: 2.5vw;
+        font-size: 3vw;
+        display: flex;
+        flex-direction: column;
+        gap: 10vw;
+    }
+
+    form .signBottom .BlueSpace{
+        font-weight: bold;
+    }
+
+
+    /*==================================
+        End of sign up design responsiveness
+    ==================================*/
+
+    #header #menuIcon{
+        display: block;
+        font-weight: bold;
+        font-size: 5vw;
+    }
+
+    #header nav .logo a i,h2{
+        font-size: 5vw;
+    }
+
+    #header nav ul{
+        right: -100%;
+        top: 10vw;
+        position: fixed;
+        background-color: #eea5a5;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        transition: all 1s ease-in-out;
+        z-index: 1000;
+        padding: 20vw;
+
+        /* li a{
+            font-size: 6vw;
+            color: var(--text-color);
+        } */
+    }
+
+    #header nav ul li a{
+        color: var(--text-color);
+        font-size: 6vw;
+        width: 100%;
+    }
+
+    #header nav ul li a:hover{
+        background-color: var(--secondary-color);
+        color: aliceblue;
+        
+    }
+
+    #header nav ul button{
+        padding: 2.5vw 3.5vw;
+        font-size: 5vw;
+    }
+
+    #header nav ul.active{
+       right: -20%;
+    }
+
+    #header .heroHeader .heroText h1{
+        font-size: 6vw;
+    }
+    
+    #header .heroHeader .heroText p{
+        font-size: 2vw;
+        letter-spacing: 1px;
+    }
+
+
+    /*==================================
+        End of hero section design responsiveness
+    ==================================*/
+
+ 
+    .dealers_section .section_title h2{
+        font-size: 7vw;
+        margin-bottom: 5vw;
+    }
+
+    .dealers_section .dealers_container{     
+        grid-template-columns: 1fr;       
+    }
+
+    .dealers_section .dealers_container .card{
+        padding: 2vw 5vw;
+    }
+
+    .dealers_section .dealers_container .card .logo h2{
+        font-size: 4vw;
+    }
+
+    .dealers_section .dealers_container .card .card_body{
+        font-size: 3vw;
+    }
+    .dealers_section .dealers_container .card .card_body .percentile{
+        font-size: 5vw;
+        color: var(--primary-color);
+    }
+  
+    .dealers_section .dealers_container .card .card_bottom .bottom_right{ 
+        font-size: 3vw;
+    }
+
+    .dealers_section .dealers_container .card .card_bottom .bottom_left a{ 
+        font-size: 3vw;
+    }
+
+
+    /*==================================
+        End of dealers section design responsiveness
+    ==================================*/
+    .populars_section .section_title h2{
+        font-size: 7vw;
+        margin-bottom: 5vw;
+    }
+
+    .populars_section .popular_container{
+        grid-template-columns: 1fr;
+    }
+
+    .populars_section .popular_container .card{       
+        padding: 2vw 4vw;     
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_right h5{
+        font-size: 4vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_right small{
+        font-size: 3vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_left h5{
+        font-size: 4vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_left .stars{
+        font-size: 3vw;
+    }
+
+
+
+    main{ 
+
+        #menuIcon{
+            display: block;
+            font-size: 5vw;
+            background-color: #e0ddf4;
+            border-radius: 20px;
+            align-content: center;
+            text-align: center;
+            width: 30px;
+            height: 30px;
+            font-weight: bold;
+        }
+
+        .main_header{
+            padding: 2vw 1vw;
+            height: 50px;
+            background-color: #f9f6e9;
+
+            nav{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                position: relative;
+
+                ul{
+                    right: -100%;
+                    top: 10vw;
+                    position: fixed;
+                    background-color: #efefef;
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    transition: all 1s ease-in-out;
+                    z-index: 100;
+                    padding: 20vw;
+
+                    li a{
+                        font-size: 6vw;
+                        color: var(--text-color);
+                    }
+                }
+                
+                .logo{
+                   
+                    display: block;
+                    transition: all 300ms ease-in-out;
+    
+                }
+                .logo a{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 0.5vw;
+                    margin-right: 6vw;
+
+                    h2{
+                        font-size: 6vw;
+                    }
+                    i{
+                        font-size: 6vw;
+                    }
+                }
+                .logo a:hover{
+                    letter-spacing: 2px;
+                    color: var(--primary-color);
+                }
+            }
+        }
+    
+        .main_content{
+            width: 100%;
+            min-height: auto;
+            position: relative;
+            display: flex;
+            /* display: none; */
+    
+            aside{
+               display: none;
+    
+    
+                .buy_rent_links{
+                    display: flex;
+                    align-items: center;
+                    gap: 7vw;
+                    margin-bottom: 3vw;
+    
+                    button{
+                        color: var(--text-color);
+                        border: 2px solid #ffffff;
+                        padding: 0 3vw;
+                        padding: 0.5vw 2vw;
+                        font-family: 'montserrat';
+                        background-color: transparent;
+                        font-size: 1.1vw;
+                        border-radius: 10px;
+                        cursor: pointer;
+                        transition: all 300ms ease-in-out;
+                    }
+                    button:hover{
+                        color: var(--text-color2);
+                        background-color: var(--text-color);
+                    }
+                }
+                label{
+                    font-size: 1vw;
+                }
+                .house_type, .price_range, .floor_area, .lot_area, .built_year{
+                    margin-bottom: 2vw;
+                    color: var(--text-color);
+                }
+                .house_type .check_box, .price_range .check_box{
+                    margin-bottom: 0.5vw;
+                }
+                .house_type h4, .price_range h4, .floor_area h4, .lot_area h4, .built_year h4{
+                    margin-bottom: 1vw;
+                }
+    
+                .price_range .check_box #custom a{
+                    /* text-decoration: none; */
+                    color: var(--primary-color);
+                }
+    
+                .floor_area form, .lot_area form{
+                    display: flex;
+                    align-items: center;
+                }
+    
+                .floor_area .form_group, .lot_area .form_group, .built_year .form_group{
+                    display: flex;
+                    flex-direction: column;
+                }
+             
+    
+                .floor_area .form_group input, .lot_area .form_group input{
+                    padding: 0.5vw 1vw;
+                    margin-top: 0.3vw;
+                    width: 90%;
+                    border-radius: 5px;
+                    border: none;
+                }
+                .floor_area .form_group input::placeholder, .lot_area .form_group input::placeholder{
+                    font-family: 'montserrat', sans-serif;
+                }
+    
+                .floor_area .form_group input:focus, .lot_area .form_group input:focus{
+                    outline:  0.5px solid rgb(9, 9, 9);
+                }
+    
+                .built_year form{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1vw;
+                }
+                .built_year .form_group select{
+                    padding: 0.5vw 1vw;
+                    margin-top: 0.3vw;
+                    width: 100%;
+                    border-radius: 5px;
+                    border: none;
+                }
+    
+                .search_btn button{
+                    padding: 0.6vw 2vw;
+                    width: 100%;
+                    border: none;
+                    border-radius: 5px;
+                    font-size: 1.2vw;
+                    font-family: 'montserrat', sans-serif;
+                    background-color: var(--primary-color);
+                    color: var(--text-color2);
+                    transition: all 300ms ease-in-out;
+                    cursor: pointer;
+                } 
+                .search_btn button:hover{
+                    background-color: var(--secondary-color);
+                } 
+            }
+    
+            .content_container{
+                width: 100%;
+
+                .location_container{
+                    box-shadow: none;          
+                }
+
+                .house_contents .top_text{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 3vw 1vw;
+
+                    .form_group{
+                        display: flex;
+                        align-items: center;
+                        gap: 1vw;
+                    }
+    
+                    .form_group select{
+                        padding: 0.3vw 0.3vw;
+                        /* width: 100%; */
+                        border-radius: 5px;
+                        border: none;
+                    }
+                    .form_group select option{
+                        font-family: 'montserrat', sans-serif;
+                    }
+    
+                    .liststyle_icons {
+                       display: none;
+                        
+                    }
+                 
+                    .filter_house{
+                        display: flex;
+                        align-items: center;
+                        gap: 1vw;
+                        h5{
+                            font-size: 5vw;
+                            font-weight: normal;
+                        }
+                        i{
+                            font-size: 5vw;
+                        }
+                    }
+                }
+    
+                .houses{
+                   grid-template-columns: 1fr;
+
+                    .card{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        background-color: var(--card-bg);
+                        padding: 0.5vw 1vw;
+                        border-radius: var(--card-border-radius);
+                        box-shadow: var(--card-shadow);
+                        border: var(--card-border);
+                        position: relative;
+    
+                        .house_price{
+                            position: absolute;
+                            top: 0;
+                            right: 0;
+                            left: 0;
+                            align-self: center;
+                            text-align: center;
+                            background-color: var(--primary-color);
+                            padding: 2vw 1vw;
+                            border-radius: var(--card-border-radius);
+                            box-shadow: var(--shadow);
+                            z-index: 99;
+                            color: var(--text-color2);
+                            transition: all 300ms ease-in-out;
+                            cursor: pointer;
+                        }
+                        .house_price:hover{
+                            background-color: var(--text-color2);
+                            color: var(--text-color);
+                        }
+                    
+    
+                        .card_bottom{
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            margin-top: 1vw;
+                            padding: 0 3vw;
+    
+                            .bottom_right h5{
+                                font-size: 3vw;
+                                margin-top: 1vw;
+                            }
+
+                            .bottom_right small{
+                                font-size: 2.5vw;
+                                /* margin-bottom: 0.5vw; */
+                            }
+    
+                            .bottom_left .stars .ri-star-fill, .ri-star-half-fill, .ri-star-line{
+                                color: var(--secondary-color);
+                                font-size: 2.5vw;
+                             }
+                        }
+                    }
+    
+    
+                }
+            }
+    
+            .seller_container{
+                padding: 10vw 0;
+         
+
+                .contents{
+                   
+                    .uploadImageConatiner{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        flex-direction: column;
+                        gap: 4vw;
+                    }
+                }
+    
+                h4{
+                    color: var(--text-color);
+                }
+    
+                i{
+                    font-size: 4vw;
+                }
+    
+                .seller_info{
+
+                    h4{
+                        font-size: 7vw;
+                        margin-bottom: 4vw;
+                    }
+
+                    .form_group{
+                        display: flex;
+                        flex-direction: column;
+                        margin-top: 1vw;
+                        margin-bottom: 2vw;
+             
+    
+                        label{
+                            margin-bottom: 0.5vw;
+                        }
+    
+                        input{
+                            width: 100%;
+                            padding: 2vw 1.5vw;
+                        }
+
+                        input:focus{
+                            outline: none;
+                        }
+                        
+                        input::placeholder{
+                            font-family: 'montserrat', sans-serif;
+                        }
+                    }
+                }
+    
+                .house_photo{
+                    display: flex;
+                    flex-direction: column;
+                }
+    
+                .property_owner_photo{
+                    display: flex;
+                    flex-direction: column;
+                }
+    
+                .house_photo label, .property_owner_photo label{
+                    width: 300px;
+                    height: 100px;
+                    border: 2px dashed var(--primary-color);
+                    padding: 1vw 1.5vw;
+
+                    .img_view, .img_view2{
+                        display: flex;
+                        align-items: center;
+                        flex-direction: column;
+                        justify-content: center;
+                    }
+                   
+                }
+    
+                .house_photo label:hover, .property_owner_photo label:hover{
+                    transform: none;
+                }
+    
+                .uploadbtn{
+    
+                    button{
+                        margin-top: 0.5vw;
+                        padding: 2vw 2vw;
+                        font-size: 3vw;
+                        border-radius: 10px;
+                        width: 100%;
+                    }
+
+                }
+            }
+    
+            .payment_section{
+            
+                h4{
+                    margin-bottom: 1vw;
+                }
+    
+                .contents{
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    /* align-items: center; */
+                    justify-content: space-evenly;
+                    gap: 3vw;
+    
+    
+                    .payment_method, .online_payment{
+                        padding-top: 5vw;
+
+                        h4{
+                            margin-bottom: 3vw;
+                            font-size: 5vw;
+                        }
+                        .form_group{
+                            margin-bottom: 1.5vw;
+                        }
+                    }
+    
+                    .online_payment{
+    
+                        .form_group{
+                            margin-bottom: 3vw;
+                           
+    
+                            label{
+                                margin-bottom: 0.5vw;
+                            }
+                            input{
+                                padding: 2vw 1vw;
+                            }
+                            input::placeholder{
+                                font-family: 'montserrat', sans-serif;
+                            }
+                        
+                            button{
+                                margin-top: 2vw;
+                                padding: 2vw 2vw;
+                                font-size: 3vw;
+                                margin-bottom: 2vw;
+                            }
+                        }
+                    }
+    
+                    .visaLink{
+                       text-decoration: none;
+                    }
+    
+                    .card{
+                        padding: 3vw 3vw;
+                        width: 350px;
+                        height: 220px;
+                        background-color: transparent;
+                        box-shadow: var(--card-shadow);
+                        border: 0;
+                        border-radius: 20px;
+                        position: relative;
+                        color: var(--text-color);
+                        transition: all 300ms ease-in-out;
+    
+    
+                        h6{
+                            font-size: 3vw;
+                            margin-bottom: 2vw;
+                        }
+                        
+                        .visaImg{
+                            padding: 1vw 0;
+                            background-image: url('../images/bg2.jpg');
+                            width: 100%;
+                            background-size: cover;
+                            background-position: center;
+                            border-radius: 20px;
+                            background-repeat: no-repeat;
+                        }
+    
+                        button{
+                            margin-top: 1vw;
+                            padding: 0.5vw 2vw;
+                            font-family: 'montserrat';
+                            background-color: var(--primary-color);
+                            font-size: 1.1vw;
+                            border-radius: 10px;
+                            cursor: pointer;
+                            width: 45%;
+                            transition: all 300ms ease-in-out;
+                            border: none;
+                            color: var(--text-color2);
+                            margin-bottom: 1vw;
+                        }
+        
+                        button:hover{
+                            background-color: var(--secondary-color);
+                        }
+                    }
+    
+                    .card:hover{
+                        box-shadow: var(--shadow);
+                        border: none;
+                    }
+                }
+              
+            }
+         
+            .detail_container{
+                padding: 3.5vw 3vw;
+    
+                img{
+                    width: 100%;
+                    border-radius: 20px;
+                }
+    
+                .top{
+                    grid-template-columns: 1fr;
+                    
+    
+                    .top_left{
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        align-items: center;
+                        gap: 2vw;
+                    }
+                }
+    
+                .bottom{
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    justify-content: center;
+                    padding: 1vw 0;
+                    min-width: 100%;
+                    align-items: center;
+                    
+                    .bottom_right{
+                        width: 100%;
+                        margin-bottom: 2vw;
+                        border-bottom: 2px solid rgba(30, 30, 30, 0.101);
+                    }
+                    .bottom_right .icons i{
+                        font-size: 7vw;
+                    }
+    
+                    .amount_text{
+                        margin-top: 1vw;
+    
+                        h4{
+                            font-size: 10vw;
+                            margin-bottom: 0.5vw;
+                        }
+                        h4 small{
+                            font-size: 3vw;
+                        }
+    
+                        p{
+                            font-size: 3.5vw;
+    
+                            span{
+                                font-size: 5vw;
+                                font-weight: bold;
+                            }
+                        }
+                    }
+    
+                    .agent{
+                        display: flex;
+                        align-items: center;
+                        margin-top: 2vw;
+                        width: 100%;
+                        gap: 2vw;
+                        border-radius: 5px;
+                        margin-bottom: 2vw;
+    
+                        .logo{
+                            small{
+                                font-size: 3vw;
+                            }
+                            
+                        }
+    
+                        .logo a{
+                            display: flex;
+                            align-items: center;
+                            text-decoration: none;
+                            color: var(--text-color);
+                           
+                            i{
+                                font-size: 5vw;
+                            }
+    
+                            h2{
+                                font-size: 5vw;
+                            }
+                        }
+    
+                        .contact_btn{
+                            background-color: #1e1e1e;
+                            border-radius: 5px;
+                            padding: 2vw 3vw;
+                            transition: all 300ms ease-in-out;
+                            cursor: pointer;
+                            
+                            a{
+                                text-decoration: none;
+                                color: var(--text-color2);
+                                font-size: 3vw;
+                                display: block;
+                                
+                            }
+                        }
+    
+                        .contact_btn:hover{
+                            background-color: var(--secondary-color);
+                            
+                        }
+                    }
+    
+                    .bottom_left{
+                        color: var(--text-color);
+
+                        table{
+                            margin: 3vw 0;
+                            width: 100%;
+                            /* border: 1px solid salmon; */
+    
+                            th, td{
+                                border-bottom: 1px solid rgb(67, 67, 67);
+                                border-right: 1px solid rgb(67, 67, 67);
+                                font-size: 3vw;
+                                padding: 1vw;
+                                text-align: center;
+                            }
+                            td{
+                                font-size: 2.5vw;
+                            }
+                        }
+    
+                        .description_text p{
+                            font-size: 3vw;
+                            font-weight: 300;
+                        }
+    
+                        .rent_btn button{
+                            margin-top: 2vw;
+                            padding: 2vw 2vw;
+                            font-size: 3vw;
+                            width: 100%;
+                            margin-bottom: 0;
+                        }
+                    }
+                 
+                }
+    
+            }
+    
+            .inprogress_section{
+                grid-template-columns: 1fr;
+                padding: 10vw 3vw;
+
+                .inprogress{
+                    
+                    .progress_container{
+                        display: grid;
+                        grid-template-columns: 2fr 1fr;
+                        align-items: center;
+                        gap: 5vw;
+    
+                        .inprogress_card{
+    
+                            .card{
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: center;
+                                background-color: var(--card-bg);
+                                padding: 0 1vw;
+                                border-radius: var(--card-border-radius);
+                                box-shadow: var(--card-shadow);
+                                border: var(--card-border);
+                                position: relative;
+                                /* width: 100%; */
+            
+                                .house_price{
+                                    position: absolute;
+                                    top: 0;
+                                    right: 0;
+                                    left: 0;
+                                    align-self: center;
+                                    text-align: center;
+                                    background-color: var(--primary-color);
+                                    padding: 1vw 1vw;
+                                    border-radius: var(--card-border-radius);
+                                    box-shadow: var(--shadow);
+                                    z-index: 99;
+                                    color: var(--text-color2);
+                                    transition: all 300ms ease-in-out;
+                                    cursor: pointer;
+                                }
+        
+                                .house_price:hover{
+                                    background-color: var(--text-color2);
+                                    color: var(--text-color);
+                                }
+        
+                             
+                                .card_bottom{
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: space-between;
+                                    margin-top: 1vw;
+            
+                                    .bottom_right h5{
+                                        font-size: 3vw;
+                                        margin-bottom: 0.5vw;
+                                    }
+    
+                                    .bottom_right small{
+                                        font-size: 2vw
+                                    }
+            
+                                    .bottom_left .stars .ri-star-fill, .ri-star-half-fill, .ri-star-line{
+                                        color: var(--secondary-color);
+                                        font-size: 2vw;
+                                     }
+                                }
+                            }
+                        }
+    
+                        .inprogress_text{
+                            color: var(--text-color);
+    
+                            h5{
+                                font-size: 5vw;
+                                margin-bottom: 1vw;
+                                color: var(--secondary-color);
+                            }
+
+                            p{
+                                font-size: 2.3vw;
+                                margin-bottom: 1vw;
+    
+                                span{
+                                    font-weight: bold;
+                                }
+                            }
+
+                            button{
+                                margin-top: 1vw;
+                                padding: 1vw 4vw;
+                                font-family: 'montserrat';
+                                background-color: var(--text-color);
+                                font-size: 2.5vw;
+                                border-radius: 10px;
+                                cursor: pointer;
+                               
+                                transition: all 300ms ease-in-out;
+                                border: none;
+                                color: var(--text-color2);
+                                margin-bottom: 1vw;
+                            }
+
+                            button:hover{
+                                background-color: var(--secondary-color);
+                            }
+                        }
+    
+                    }
+                    
+                }
+                
+                .ads{
+                    background: #efefef;
+                    box-shadow: var(--shadow);
+                    height: 100%;
+                    padding: 2vw 3vw;
+                    border-radius: 20px;
+                    align-items: center;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+    
+                    h4{
+                        margin-bottom: 4vw;
+                        font-size: 5vw;
+                    }
+                    .img_container{
+                        width: 90%;
+    
+                        img{
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+    
+        }
+    }
+}
+
+/* Small devices (tablets) */
+@media (min-width: 600px) and (max-width: 768px) {
+    
+    .sign_container{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .sign_container .signRight{
+        width: 100%;
+        height: 40%;
+        border-bottom-left-radius: 70px;
+        /* border-top-left-radius: 70px; */
+      
+        border-top-right-radius: 0;
+        border-right: 0;
+        border-bottom: 2px solid var(--primary-color);
+    }
+
+    .sign_container .signRight img{
+        width: 70%;
+        height: 100%;
+        object-fit: cover;
+        align-items: center;
+        margin-left: 15vw;
+    }
+     
+    .sign_container .signLeft{
+        width: 100%;
+        height: auto;
+        padding: 5vw 8vw;     
+        background-color: rgb(247, 243, 238);
+    }
+
+    .sign_container .signLeft .logo{
+        margin-bottom: 4vw;
+    }
+
+    .sign_container .signLeft .logo i, h2{ 
+        font-size: 4vw;
+    }
+    
+    form .signTop h3{
+        font-size: 5vw;
+        margin-bottom: 1vw;  
+    }
+
+    form .signTop p{
+        font-size: 2.5vw;
+        margin-bottom: 3vw;       
+    }
+
+    form .form-group{
+        margin-bottom: 3vw;
+    }
+    
+    
+    form .form-group label{ 
+        margin-bottom: 0.8vw;
+     }
+
+    form .form-group input{
+        padding: 2vw 4vw;
+        width: 100%;
+    }
+
+    form .checkbox{
+        font-size: 2vw;
+        margin-bottom: 2vw;
+    }
+
+    form .signBtn{
+        padding: 1vw 5vw;
+        font-size: 2vw;
+        margin-top: 0;
+    }
+   
+    form .signBottom{
+        margin-top: 2.5vw;
+        font-size: 2vw;
+        display: flex;
+        flex-direction: column;
+        gap: 10vw;
+    }
+    form .signBottom .BlueSpace{
+        font-weight: bold;
+    } 
+
+    /*==================================
+        End of sign up design responsiveness
+    ==================================*/
+
+    #header #menuIcon{
+        display: block;
+        font-weight: bold;
+        font-size: 3vw;
+    }
+
+    #header nav .logo a{
+        font-size: 4vw;
+    }
+
+    #header nav ul{
+       position: fixed;
+       right: -100%;
+       top: 3rem;
+       flex-direction: column;
+       display: flex;
+       width: 100%;
+       height: 100%;
+       transition: 0.8s all ease ;
+       padding: 1vw 3vw;
+       justify-content: center;
+       align-items: flex-start;     
+       z-index: 99; 
+    }
+
+    #header nav ul li a{
+        color: var(--text-color);
+        font-size: 5vw;
+        width: 100%;
+    }
+
+    #header nav ul li a:hover{
+        background-color: var(--secondary-color);
+        color: aliceblue;
+        
+    }
+
+    #header nav ul button{
+        padding: 1vw 2.5vw;
+        font-size: 3vw;
+    }
+
+    #header nav ul.active{
+       right: -20%;
+    }
+
+    #header .heroHeader .heroText h1{
+        font-size: 6vw;
+    }
+    
+    #header .heroHeader .heroText p{
+        font-size: 2.5vw;
+    }
+
+   /*==================================
+        End of hero section design responsiveness
+    ==================================*/
+
+
+    .dealers_section .section_title h2{
+        font-size: 3vw;
+    }
+
+    .dealers_section .dealers_container{       
+        grid-template-columns: repeat(2, 2fr);       
+    }
+
+    .dealers_section .dealers_container .card .logo h2{
+        font-size: 2.5vw;
+    }
+
+    .dealers_section .dealers_container .card .card_body{
+        font-size: 1.5vw;
+    }
+    .dealers_section .dealers_container .card .card_body .percentile{
+        font-size: 2.5vw;
+    }
+  
+    .dealers_section .dealers_container .card .card_bottom .bottom_right{ 
+        font-size: 1.5vw;
+    }
+
+    .dealers_section .dealers_container .card .card_bottom .bottom_left a{ 
+        font-size: 1.5vw;
+    }
+
+
+    /*==================================
+        End of dealers section design responsiveness
+    ==================================*/
+
+    .populars_section .popular_container{
+        grid-template-columns: repeat(2, 2fr);
+        align-items: center;
+    }
+
+    .populars_section .popular_container .card{       
+        padding: 1vw 2vw;     
+    }
+
+
+    .populars_section .popular_container .card .card_bottom .bottom_right h5{
+        font-size: 2vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_right small{
+        font-size: 1.5vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_left h5{
+        font-size: 2vw;
+    }
+
+    .populars_section .popular_container .card .card_bottom .bottom_left .stars{
+        font-size: 1.5vw;
+    }
+
+
+     /*==================================
+        End of popular design responsiveness
+    ==================================*/
+
+    main{ 
+        position: relative;
+
+        #menuIcon{
+            display: block;
+            font-size: 3vw;
+        }
+
+        .main_header{
+            padding: 1vw;
+            position: relative;
+
+            nav{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                position: relative;
+
+                ul{
+                    right: -100%;
+                    top: 8vw;
+                    position: fixed;
+                    background-color: #efefef;
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    transition: all 1s ease-in-out;
+                    z-index: 100;
+                    padding: 20vw;
+
+                    li a{
+                        font-size: 5vw;
+                        color: var(--text-color);
+                    }
+                }
+                
+                .logo{
+                   
+                    display: block;
+                    transition: all 300ms ease-in-out;
+    
+                }
+                .logo a{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 0.5vw;
+                    margin-right: 6vw;
+                   
+    
+                    i{
+                        font-size: 4vw;
+                    }
+                }
+                .logo a:hover{
+                    letter-spacing: 2px;
+                    color: var(--primary-color);
+                }
+            }
+        }
+    
+        .main_content{
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            /* display: none; */
+    
+            aside{
+               display: none;
+    
+    
+                .buy_rent_links{
+                    display: flex;
+                    align-items: center;
+                    gap: 7vw;
+                    margin-bottom: 3vw;
+    
+                    button{
+                        color: var(--text-color);
+                        border: 2px solid #ffffff;
+                        padding: 0 3vw;
+                        padding: 0.5vw 2vw;
+                        font-family: 'montserrat';
+                        background-color: transparent;
+                        font-size: 1.1vw;
+                        border-radius: 10px;
+                        cursor: pointer;
+                        transition: all 300ms ease-in-out;
+                    }
+                    button:hover{
+                        color: var(--text-color2);
+                        background-color: var(--text-color);
+                    }
+                }
+                label{
+                    font-size: 1vw;
+                }
+                .house_type, .price_range, .floor_area, .lot_area, .built_year{
+                    margin-bottom: 2vw;
+                    color: var(--text-color);
+                }
+                .house_type .check_box, .price_range .check_box{
+                    margin-bottom: 0.5vw;
+                }
+                .house_type h4, .price_range h4, .floor_area h4, .lot_area h4, .built_year h4{
+                    margin-bottom: 1vw;
+                }
+    
+                .price_range .check_box #custom a{
+                    /* text-decoration: none; */
+                    color: var(--primary-color);
+                }
+    
+                .floor_area form, .lot_area form{
+                    display: flex;
+                    align-items: center;
+                }
+    
+                .floor_area .form_group, .lot_area .form_group, .built_year .form_group{
+                    display: flex;
+                    flex-direction: column;
+                }
+             
+    
+                .floor_area .form_group input, .lot_area .form_group input{
+                    padding: 0.5vw 1vw;
+                    margin-top: 0.3vw;
+                    width: 90%;
+                    border-radius: 5px;
+                    border: none;
+                }
+                .floor_area .form_group input::placeholder, .lot_area .form_group input::placeholder{
+                    font-family: 'montserrat', sans-serif;
+                }
+    
+                .floor_area .form_group input:focus, .lot_area .form_group input:focus{
+                    outline:  0.5px solid rgb(9, 9, 9);
+                }
+    
+                .built_year form{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1vw;
+                }
+                .built_year .form_group select{
+                    padding: 0.5vw 1vw;
+                    margin-top: 0.3vw;
+                    width: 100%;
+                    border-radius: 5px;
+                    border: none;
+                }
+    
+                .search_btn button{
+                    padding: 0.6vw 2vw;
+                    width: 100%;
+                    border: none;
+                    border-radius: 5px;
+                    font-size: 1.2vw;
+                    font-family: 'montserrat', sans-serif;
+                    background-color: var(--primary-color);
+                    color: var(--text-color2);
+                    transition: all 300ms ease-in-out;
+                    cursor: pointer;
+                } 
+                .search_btn button:hover{
+                    background-color: var(--secondary-color);
+                } 
+            }
+    
+            .content_container{
+                width: 100%;
+
+                .location_container{
+                    width: 100%;
+                    /* border-radius: 20px; */
+                    position: relative;
+                    /* padding: 0 1vw; */
+                    /* background-color: #f4f4f4;
+                    border: 2px solid rgb(240, 240, 240); */
+                    /* box-shadow: var(--shadow2); */
+                    
+                }
+
+                .location_container iframe{
+                    width: 100%;
+                    border-radius: 20px;
+                    /* position: absolute; */
+                    /* object-fit: contain; */
+                    border: 2px solid black;
+                }
+
+                .house_contents .top_text{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+    
+                    .form_group{
+                        display: flex;
+                        align-items: center;
+                        gap: 1vw;
+                    }
+    
+                    .form_group select{
+                        padding: 0.3vw 0.3vw;
+                        /* width: 100%; */
+                        border-radius: 5px;
+                        border: none;
+                    }
+                    .form_group select option{
+                        font-family: 'montserrat', sans-serif;
+                    }
+    
+                    .liststyle_icons {
+                       display: none;
+                        
+                    }
+                 
+                    .filter_house{
+                        display: flex;
+                        align-items: center;
+                        gap: 1vw;
+
+                        i{
+                            font-size: 2vw;
+                        }
+                    }
+                }
+    
+                .houses{
+                   
+                    .card{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        background-color: var(--card-bg);
+                        padding: 0.5vw 1vw;
+                        border-radius: var(--card-border-radius);
+                        box-shadow: var(--card-shadow);
+                        border: var(--card-border);
+                        position: relative;
+    
+                        .house_price{
+                            position: absolute;
+                            top: 0;
+                            right: 0;
+                            left: 0;
+                            align-self: center;
+                            text-align: center;
+                            background-color: var(--primary-color);
+                            padding: 1vw 1vw;
+                            border-radius: var(--card-border-radius);
+                            box-shadow: var(--shadow);
+                            z-index: 99;
+                            color: var(--text-color2);
+                            transition: all 300ms ease-in-out;
+                            cursor: pointer;
+                        }
+                        .house_price:hover{
+                            background-color: var(--text-color2);
+                            color: var(--text-color);
+                        }
+                        .card_img{
+                            width: 100%;
+                            overflow: hidden;
+                            transition: all 300ms ease;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                           
+                           
+    
+                            img{
+                                width: 100%;
+                                object-fit: cover;
+                                border-radius: 25px;
+                                transition: all 600ms ease;
+                            }
+                            img:hover{
+                                transform: scale(1.03);
+                            }
+                        }
+    
+                        .card_bottom{
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            margin-top: 1vw;
+    
+                            .bottom_right h5{
+                                font-size: 2vw;
+                                margin-bottom: 0.3vw;
+                            }
+
+                            .bottom_right small{
+                                font-size: 1.2vw;
+                                margin-bottom: 0.3vw;
+                            }
+    
+                            .bottom_left .stars .ri-star-fill, .ri-star-half-fill, .ri-star-line{
+                                color: var(--secondary-color);
+                                font-size: 1.5vw;
+                             }
+                        }
+                    }
+    
+    
+                }
+            }
+    
+            .seller_container{
+                width: 100%;
+                /* min-height: 100vh; */
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                color: var(--text-color);
+                padding: 3vw 0;
+    
+                .contents{
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 2vw;
+    
+                    .uploadImageConatiner{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 4vw;
+                    }
+                }
+    
+                h4{
+                    color: var(--text-color);
+                }
+    
+                i{
+                    font-size: 4vw;
+                }
+    
+                .seller_info{
+                    /* margin-right: 22vw; */
+    
+                    .form_group{
+                        display: flex;
+                        flex-direction: column;
+                        margin-top: 1vw;
+                        margin-bottom: 1vw;
+             
+    
+                        label{
+                            margin-bottom: 0.5vw;
+                        }
+    
+                        input{
+                            border: 1px solid rgba(22, 22, 22, 0.502);
+                            border-radius: 6px;
+                            padding: 0.7vw 1vw; width: 45%;
+                        }
+                        input:focus{
+                            outline: none;
+                        }
+                        input::placeholder{
+                            font-family: 'montserrat', sans-serif;
+                        }
+                    }
+                }
+    
+                .house_photo{
+                    display: flex;
+                    flex-direction: column;
+                }
+    
+                .property_owner_photo{
+                    display: flex;
+                    flex-direction: column;
+                }
+    
+                .house_photo label, .property_owner_photo label{
+                    width: 500px;
+                    height: 200px;
+                    border: 2px dashed var(--primary-color);
+                    padding: 0.5vw 1vw;
+                    margin-top: 1vw;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-size: cover;
+                    background-position: center;
+                    border-radius: 10px;
+                    transition: all 300ms ease-in-out;
+    
+                    /* .img_view{
+                        display: flex;
+                        align-items: center;
+                        flex-direction: column;
+                        justify-content: center;
+                    } */
+                }
+    
+                .house_photo label:hover, .property_owner_photo label:hover{
+                    transform: translateX(2%);
+                }
+    
+                .uploadbtn{
+    
+                    button{
+                        margin-top: 0.5vw;
+                        padding: 0.5vw 2vw;
+                        font-family: 'montserrat';
+                        background-color: var(--primary-color);
+                        font-size: 1.1vw;
+                        border-radius: 10px;
+                        cursor: pointer;
+                        width: 45%;
+                        transition: all 300ms ease-in-out;
+                        border: none;
+                        color: var(--text-color2);
+                    }
+    
+                    button:hover{
+                        background-color: var(--secondary-color);
+                    }
+                }
+            }
+    
+            .payment_section{
+                width: 100%;
+                /* min-height: 100vh; */
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                color: var(--text-color);
+                padding: 3vw 0;
+    
+                h4{
+                    margin-bottom: 1vw;
+                }
+    
+                .contents{
+                    display: grid;
+                    grid-template-columns: repeat(3, 3fr);
+                    /* align-items: center; */
+                    justify-content: space-evenly;
+                    gap: 3vw;
+    
+    
+                    .payment_method{
+                        .form_group{
+                            margin-bottom: 0.5vw;
+                        }
+                    }
+    
+                    .online_payment{
+    
+                        .form_group{
+                            margin-bottom: 0.5vw;
+                            display: flex;
+                            flex-direction: column;
+    
+                            label{
+                                margin-bottom: 0.5vw;
+                            }
+                            input{
+                                border: 1px solid rgba(22, 22, 22, 0.502);
+                                border-radius: 6px;
+                                padding: 0.7vw 1vw; width: 45%;
+                                width: 100%;
+                            }
+                            input::placeholder{
+                                font-family: 'montserrat', sans-serif;
+                            }
+                            input:focus{
+                                outline: none;
+                            }
+    
+                            button{
+                                margin-top: 1vw;
+                                padding: 0.5vw 2vw;
+                                font-family: 'montserrat';
+                                background-color: var(--primary-color);
+                                font-size: 1.1vw;
+                                border-radius: 10px;
+                                cursor: pointer;
+                                width: 45%;
+                                transition: all 300ms ease-in-out;
+                                border: none;
+                                color: var(--text-color2);
+                                margin-bottom: 1vw;
+                            }
+            
+                            button:hover{
+                                background-color: var(--secondary-color);
+                            }
+                            
+                        }
+    
+                        .bankImgs{
+                           display: grid;
+                           grid-template-columns: 1fr;
+                           align-items: center;
+                           gap: 1vw;
+    
+                        }
+                    }
+    
+                    .visaLink{
+                       text-decoration: none;
+                    }
+    
+                    .card{
+                        padding: 1vw 2vw;
+                        width: 400px;
+                        height: 240px;
+                        background-color: var(--bg-color);
+                        box-shadow: var(--card-shadow);
+                        border: var(--card-border);
+                        border-radius: 20px;
+                        position: relative;
+                        color: var(--text-color);
+                        transition: all 300ms ease-in-out;
+    
+    
+                        h6{
+                            font-size: 1vw;
+                            margin-bottom: 1vw;
+                        }
+                        
+                        .visaImg{
+                            padding: 1vw 0;
+                            background-image: url('../images/bg2.jpg');
+                            width: 100%;
+                            height: 90%;
+                            background-size: cover;
+                            background-position: center;
+                            border-radius: 20px;
+                        }
+    
+                        button{
+                            margin-top: 1vw;
+                            padding: 0.5vw 2vw;
+                            font-family: 'montserrat';
+                            background-color: var(--primary-color);
+                            font-size: 1.1vw;
+                            border-radius: 10px;
+                            cursor: pointer;
+                            width: 45%;
+                            transition: all 300ms ease-in-out;
+                            border: none;
+                            color: var(--text-color2);
+                            margin-bottom: 1vw;
+                        }
+        
+                        button:hover{
+                            background-color: var(--secondary-color);
+                        }
+                    }
+    
+                    .card:hover{
+                        box-shadow: var(--shadow);
+                        border: 2px solid var(--primary-color);
+                    }
+                }
+              
+            }
+         
+            .detail_container{
+                display: flex;
+                flex-direction: column;
+                max-width: 1200px;
+                padding: 1vw 3vw;
+                color: var(--text-color);
+    
+                img{
+                    width: 100%;
+                    border-radius: 20px;
+                }
+    
+                .top{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    align-items: center;
+                    gap: 2vw;
+    
+    
+                    .top_left{
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        align-items: center;
+                        gap: 2vw;
+                    }
+                }
+    
+                .bottom{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 2vw;
+                    justify-content: center;
+                    padding: 1vw 0;
+    
+                    .bottom_right .icons i{
+                        font-size: 2vw;
+                    }
+    
+                    .amount_text{
+                        margin-top: 1vw;
+    
+                        h4{
+                            font-size: 3vw;
+                            margin-bottom: 0.5vw;
+                        }
+                        h4 small{
+                            font-size: 1vw;
+                        }
+    
+                        p{
+                            font-size: 1vw;
+    
+                            span{
+                                font-size: 2vw;
+                                font-weight: bold;
+                            }
+                        }
+                    }
+    
+                    .agent{
+                        display: flex;
+                        align-items: center;
+                        margin-top: 2vw;
+                        width: 40%;
+                        gap: 0.5vw;
+                        border-radius: 5px;
+    
+                        .logo{
+                            small{
+                                font-size: 0.7vw;
+                            }
+                            
+                        }
+    
+                        .logo a{
+                            display: flex;
+                            align-items: center;
+                            text-decoration: none;
+                            color: var(--text-color);
+    
+                            i{
+                                font-size: 1.2vw;
+                            }
+    
+                            h2{
+                                font-size: 1.2vw;
+                            }
+                        }
+    
+                        .contact_btn{
+                            background-color: #1e1e1e;
+                            border-radius: 5px;
+                            padding: 1vw 0.5vw;
+                            transition: all 300ms ease-in-out;
+                            cursor: pointer;
+                            
+                            a{
+                                text-decoration: none;
+                                color: var(--text-color2);
+                                font-size: 1vw;
+                            }
+                        }
+    
+                        .contact_btn:hover{
+                            background-color: var(--secondary-color);
+                            
+                        }
+                    }
+    
+                    .bottom_left{
+                        color: var(--text-color);
+                        table{
+                            margin: 1vw 0;
+                            /* border: 1px solid salmon; */
+    
+                            th, td{
+                                border-bottom: 1px solid rgb(67, 67, 67);
+                                border-right: 1px solid rgb(67, 67, 67);
+                                font-size: 1.2vw;
+                                padding: 0.3vw;
+                            }
+                            td{
+                                font-size: 1vw;
+                            }
+                        }
+    
+                        .description_text p{
+                            font-size: 1vw;
+                        }
+    
+                        .rent_btn button{
+                            margin-top: 1vw;
+                            padding: 0.5vw 2vw;
+                            font-family: 'montserrat';
+                            background-color: var(--primary-color);
+                            font-size: 1.1vw;
+                            border-radius: 10px;
+                            cursor: pointer;
+                            width: 45%;
+                            transition: all 300ms ease-in-out;
+                            border: none;
+                            color: var(--text-color2);
+                            margin-bottom: 1vw;
+                        }
+                        .rent_btn button:hover{
+                            background-color: var(--secondary-color);
+                        }
+                    }
+                 
+                }
+    
+            }
+    
+            .inprogress_section{
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                align-items: center;
+                justify-content: space-between;
+                padding: 1vw 4vw;
+                gap: 4vw;
+    
+                .inprogress{
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1vw;
+                    /* width: 80%; */
+    
+                    .progress_container{
+                        display: grid;
+                        grid-template-columns: 2fr 1fr;
+                        align-items: center;
+                        gap: 5vw;
+    
+                        .inprogress_card{
+    
+                            .card{
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: center;
+                                background-color: var(--card-bg);
+                                padding: 0 1vw;
+                                border-radius: var(--card-border-radius);
+                                box-shadow: var(--card-shadow);
+                                border: var(--card-border);
+                                position: relative;
+                                /* width: 100%; */
+            
+                                .house_price{
+                                    position: absolute;
+                                    top: 0;
+                                    right: 0;
+                                    left: 0;
+                                    align-self: center;
+                                    text-align: center;
+                                    background-color: var(--primary-color);
+                                    padding: 1vw 1vw;
+                                    border-radius: var(--card-border-radius);
+                                    box-shadow: var(--shadow);
+                                    z-index: 99;
+                                    color: var(--text-color2);
+                                    transition: all 300ms ease-in-out;
+                                    cursor: pointer;
+                                }
+        
+                                .house_price:hover{
+                                    background-color: var(--text-color2);
+                                    color: var(--text-color);
+                                }
+        
+                                .card_img{
+                                    width: 100%;
+                                    overflow: hidden;
+                                    transition: all 300ms ease;
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                   
+                                    img{
+                                        width: 100%;
+                                        object-fit: cover;
+                                        border-radius: 25px;
+                                        transition: all 600ms ease;
+                                    }
+        
+                                    img:hover{
+                                        transform: scale(1.03);
+                                    }
+                                }
+            
+                                .card_bottom{
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: space-between;
+                                    margin-top: 1vw;
+            
+                                    .bottom_right h5{
+                                        font-size: 1vw;
+                                        margin-bottom: 1vw;
+                                    }
+    
+                                    .bottom_right small{
+                                        font-size: 0.9vw
+                                    }
+            
+                                    .bottom_left .stars .ri-star-fill, .ri-star-half-fill, .ri-star-line{
+                                        color: var(--secondary-color);
+                                     }
+                                }
+                            }
+                        }
+    
+                        .inprogress_text{
+                            color: var(--text-color);
+    
+                            h5{
+                                font-size: 2vw;
+                                margin-bottom: 1vw;
+                                color: var(--secondary-color);
+                            }
+                            p{
+                                font-size: 1vw;
+                                margin-bottom: 1vw;
+    
+                                span{
+                                    font-weight: bold;
+                                }
+                            }
+                            button{
+                                margin-top: 1vw;
+                                padding: 0.5vw 2vw;
+                                font-family: 'montserrat';
+                                background-color: var(--text-color);
+                                font-size: 1.1vw;
+                                border-radius: 10px;
+                                cursor: pointer;
+                               
+                                transition: all 300ms ease-in-out;
+                                border: none;
+                                color: var(--text-color2);
+                                margin-bottom: 1vw;
+                            }
+                            button:hover{
+                                background-color: var(--secondary-color);
+                            }
+                        }
+    
+                    }
+                    
+                }
+                .ads{
+                    background: #f4ecd2;
+                    box-shadow: var(--shadow);
+                    height: 100%;
+                    padding: 2vw 3vw;
+                    border-radius: 20px;
+    
+                    h4{
+                        margin-bottom: 1vw;
+                        font-size: 2vw;
+                    }
+                    .img_container{
+                        width: 100%;
+    
+    
+                        img{
+                            width: 100%;
+                            border-radius: 20px;
+                            margin-bottom: 0.5vw;
+                        }
+                    }
+                }
+            }
+    
+        }
+    }
+}
+
+/* Medium devices (tablets & small desktops) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .sign_container{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .sign_container .signRight{
+        width: 100%;
+        height: 40%;
+        border-bottom-left-radius: 50px;
+        border-top-right-radius: 0;
+        border-right: 0;
+        border-bottom: 2px solid var(--primary-color);
+    }
+
+    .sign_container .signRight img{
+        width: 70%;
+        height: 100%;
+        object-fit: cover;
+        align-items: center;
+        margin-left: 15vw;
+    }
+     
+    .sign_container .signLeft{
+        width: 100%;
+        height: auto;
+        padding: 5vw 8vw;     
+        background-color: rgb(247, 243, 238);
+    }
+
+    .sign_container .signLeft .logo{
+        margin-bottom: 4vw;
+    }
+
+    .sign_container .signLeft .logo i, h2{ 
+        font-size: 4vw;
+    }
+    
+    form .signTop h3{
+        font-size: 5vw;
+        margin-bottom: 1vw;  
+    }
+
+    form .signTop p{
+        font-size: 2.5vw;
+        margin-bottom: 3vw;       
+    }
+
+    form .form-group{
+        margin-bottom: 3vw;
+    }
+    
+    
+    form .form-group label{ 
+        margin-bottom: 0.8vw;
+     }
+
+    form .form-group input{
+        padding: 2vw 4vw;
+        width: 100%;
+    }
+
+    form .checkbox{
+        font-size: 2vw;
+        margin-bottom: 2vw;
+    }
+
+    form .signBtn{
+        padding: 1vw 5vw;
+        font-size: 2vw;
+        margin-top: 0;
+    }
+   
+    form .signBottom{
+        margin-top: 2.5vw;
+        font-size: 2vw;
+        display: flex;
+        flex-direction: column;
+        gap: 10vw;
+    }
+    form .signBottom .BlueSpace{
+        font-weight: bold;
+    } 
+}
+
+/* Large devices (desktops) */
+@media (min-width: 992px) and (max-width: 1199px) {
+ 
+}
+
+/* Extra large devices (large desktops) */
+@media (min-width: 1200px) {
+   
+}
+
+/* Ultra-wide devices (4K monitors) */
+@media (min-width: 1600px) {
+    
+}

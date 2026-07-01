@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kira Payment--</title>
+
+    <!-- main css stylesheet  -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- responsiveness  -->
+     <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- remix icons link  -->
+    <link rel="stylesheet" href="assets/icons/remixicon.css">
+
+    <!-- website logo  -->
+    <link rel="shortcut icon" href="assets/images/bg.png" type="image/x-icon">
+
+</head>
+<body>
+
+  <main>
+        <!-- navigation container  -->
+        <section class="main_header">
+            <nav>
+               
+                <div class="logo">
+                    <a href="#">
+                        <i class="ri-home-smile-2-line"></i>
+                        <h2>Kira</h2>
+                    </a>
+                </div>
+
+                <ul>
+                    <li><a href="dashboard.html">Home</a></li>
+                    <li><a href="inprogress.html">Progress</a></li>
+                    <li><a href="sell.html">Sell</a></li>
+                    <li><a href="dealers.html">Dealers</a></li> 
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="settings.html"><i class="ri-settings-2-line"></i></a></li>
+                    <!-- <li><a href="#"><i class="ri-user-3-line"></i></a></li> -->
+                </ul>
+
+                <i class="ri-menu-3-line" id="menuIcon"></i>
+            </nav>
+        </section>
+
+
+        <!-- main content container  -->
+        <section class="main_content">
+            <div class="payment_section">
+               <div class="contents">
+                    <article>
+                        <div class="payment_method">
+                            <h4>Payment Method</h4>
+                            <form action="#">
+                                <div class="form_group">
+                                    <input type="radio" value="online" id="online" irequired >
+                                    <label for="online">Online Payment</label>
+                                </div>
+                                <div class="form_group">
+                                    <input type="radio" value="person" id="person" required>
+                                    <label for="person">By Person</label>
+                                </div>
+                            </form>
+                        </div>                       
+                    </article>
+
+                    <article>
+                        <div class="online_payment">
+                            <h4>Online Payment</h4>
+                            <form action="#">
+                                <div class="form_group">
+                                    <label for="fullname">Full Name</label>
+                                    <input type="text" placeholder="full name" required>     
+                                </div>
+                                <div class="form_group">
+                                    <label for="phonenumber">Phone Number</label>
+                                    <input type="text" placeholder="phone number" required> 
+                                    <article class="paywithbtn">
+                                        <button type="submit">Pay With</button>
+                                    </article>
+                                </div>
+                            </form>
+                            <section class="bankImgs">
+                                <div>
+                                    <a href="#"><img src="assets/images/payment logos/Telebirr.png" alt="tellbirr" width="120"></a>
+                                    <a href="#"><img src="assets/images/payment logos/chapa.webp" alt="chappa" width="120"></a>
+                                    <a href="#"><img src="assets/images/payment logos/negd bank.jpeg" alt="commericial bank" width="120"></a>
+                                </div>
+                                <div>
+                                    <a href="#"><img src="assets/images/payment logos/wogagen.png" alt="wegagen bank" width="120"></a>
+                                    <a href="#"><img src="assets/images/payment logos/dashen.jpg" alt="dashen bank" width="120"></a>
+                                    <a href="#"><img src="assets/images/payment logos/coop.png" alt="cooop bank" width="120"></a>
+                                </div>
+                            </section>
+                        </div>                       
+                    </article>
+
+
+                    <article>
+                       <a href="#" class="visaLink">
+                            <div class="card">
+                                <h6>Pay With VISA</h6>
+                                <div class="visaImg"></div>
+                            </div>
+                       </a>
+                    </article>
+               </div>
+            </div>
+        </section>
+
+
+  </main>
+
+
+    <script src="assets/js/dashboard.js"></script> 
+    
+</body>
+</html>
